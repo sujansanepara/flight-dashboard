@@ -1,0 +1,13 @@
+.env
+crud.py
+
+__pycache__/
+*.pyc
+
+venv/
+env/
+
+.streamlit/
+
+.DS_Store
+Thumbs.db
